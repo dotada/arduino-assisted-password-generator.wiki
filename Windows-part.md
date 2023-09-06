@@ -1,5 +1,6 @@
 # Requirements: 
-- Windows PC
+- [Windows PC](https://en.wikipedia.org/wiki/Microsoft_Windows)
+- [.NET Framework 4.8.1 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481)
 
 # App instructions:
 You're welcome to download the release or build it yourself.
